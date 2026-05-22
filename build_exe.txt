@@ -1,0 +1,11 @@
+If a previous build is running, stop it first:
+
+taskkill /IM main.exe /F
+
+Build the executable from this folder with:
+
+pyinstaller main.spec
+
+If you need a clean rebuild first:
+
+pyinstaller --clean main.spec
